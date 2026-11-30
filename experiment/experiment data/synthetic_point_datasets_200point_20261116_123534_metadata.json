@@ -1,0 +1,1743 @@
+{
+  "generator": "generate_dataset_new.py",
+  "seed": 42,
+  "points_per_dataset": 200,
+  "datasets_per_geometry": 10,
+  "geometry_count": 17,
+  "total_datasets": 170,
+  "noise_level": 0.1,
+  "normalization": {
+    "method": "isotropic_fit_bbox_centered",
+    "coordinate_min": 1,
+    "coordinate_max": 500,
+    "preserves_aspect_ratio": true,
+    "centers_bounding_box": true
+  },
+  "coordinate_min": 1,
+  "coordinate_max": 500,
+  "label_mapping": {
+    "blue": 0,
+    "red": 1
+  },
+  "geometries": [
+    "uniform",
+    "alternating_grid",
+    "circles",
+    "moons",
+    "spirals",
+    "sine",
+    "parabola",
+    "pinwheel",
+    "box_in_box",
+    "xor_grid",
+    "bullseye",
+    "diamond_in_diamond",
+    "multi_arm_spirals",
+    "s_curve",
+    "sinusoidal_bands",
+    "radial_sectors",
+    "ring_of_blobs"
+  ],
+  "datasets": [
+    {
+      "dataset_index": 0,
+      "geometry": "uniform",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 16138347438539916964,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 1,
+      "geometry": "uniform",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 63,
+      "blue_count": 137,
+      "dataset_seed": 134183728835869882,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 2,
+      "geometry": "uniform",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 11601846009883706861,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 3,
+      "geometry": "uniform",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 145,
+      "blue_count": 55,
+      "dataset_seed": 3747978530954135749,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 4,
+      "geometry": "uniform",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 9900477637622965334,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 5,
+      "geometry": "uniform",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 145,
+      "blue_count": 55,
+      "dataset_seed": 661281422688282993,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 6,
+      "geometry": "uniform",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 3011106312394044631,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 7,
+      "geometry": "uniform",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 148,
+      "blue_count": 52,
+      "dataset_seed": 16176970332176372554,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 8,
+      "geometry": "uniform",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 165503670820534583,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 9,
+      "geometry": "uniform",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 63,
+      "blue_count": 137,
+      "dataset_seed": 6134032994440706937,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 10,
+      "geometry": "alternating_grid",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 8557154790156791364,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 11,
+      "geometry": "alternating_grid",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 69,
+      "blue_count": 131,
+      "dataset_seed": 15761794694688799660,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 12,
+      "geometry": "alternating_grid",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 6904272788004776631,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 13,
+      "geometry": "alternating_grid",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 44,
+      "blue_count": 156,
+      "dataset_seed": 15366845319173785212,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 14,
+      "geometry": "alternating_grid",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 3944094060050347669,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 15,
+      "geometry": "alternating_grid",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 60,
+      "blue_count": 140,
+      "dataset_seed": 4910985839736976611,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 16,
+      "geometry": "alternating_grid",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 7382187975121682178,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 17,
+      "geometry": "alternating_grid",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 44,
+      "blue_count": 156,
+      "dataset_seed": 14914064762432281306,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 18,
+      "geometry": "alternating_grid",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 887972120279483394,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 19,
+      "geometry": "alternating_grid",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 157,
+      "blue_count": 43,
+      "dataset_seed": 17249871241661817592,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 20,
+      "geometry": "circles",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 6639346594566526656,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 21,
+      "geometry": "circles",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 61,
+      "blue_count": 139,
+      "dataset_seed": 14479908252768734644,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 22,
+      "geometry": "circles",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 8332385848961909500,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 23,
+      "geometry": "circles",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 61,
+      "blue_count": 139,
+      "dataset_seed": 11544385897665067792,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 24,
+      "geometry": "circles",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 16483755130181817399,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 25,
+      "geometry": "circles",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 138,
+      "blue_count": 62,
+      "dataset_seed": 10320830462067393971,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 26,
+      "geometry": "circles",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 10564583945368948482,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 27,
+      "geometry": "circles",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 68,
+      "blue_count": 132,
+      "dataset_seed": 14727834586995636575,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 28,
+      "geometry": "circles",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 1361557078846039686,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 29,
+      "geometry": "circles",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 66,
+      "blue_count": 134,
+      "dataset_seed": 11485569215656238371,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 30,
+      "geometry": "moons",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 13727499832938359109,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 31,
+      "geometry": "moons",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 132,
+      "blue_count": 68,
+      "dataset_seed": 5755519714733469488,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 32,
+      "geometry": "moons",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 12121078070112635355,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 33,
+      "geometry": "moons",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 43,
+      "blue_count": 157,
+      "dataset_seed": 10214120191105317125,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 34,
+      "geometry": "moons",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 6374636865934056671,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 35,
+      "geometry": "moons",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 144,
+      "blue_count": 56,
+      "dataset_seed": 12291399318600491330,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 36,
+      "geometry": "moons",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 16758790526315136135,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 37,
+      "geometry": "moons",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 63,
+      "blue_count": 137,
+      "dataset_seed": 9661225989050969177,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 38,
+      "geometry": "moons",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 4120423217232278781,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 39,
+      "geometry": "moons",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 41,
+      "blue_count": 159,
+      "dataset_seed": 15743747290321209665,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 40,
+      "geometry": "spirals",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 1612484353003588041,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 41,
+      "geometry": "spirals",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 129,
+      "blue_count": 71,
+      "dataset_seed": 969220194277378542,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 42,
+      "geometry": "spirals",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 2025229744828249246,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 43,
+      "geometry": "spirals",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 149,
+      "blue_count": 51,
+      "dataset_seed": 7146834657017478863,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 44,
+      "geometry": "spirals",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 14304658353005650596,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 45,
+      "geometry": "spirals",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 159,
+      "blue_count": 41,
+      "dataset_seed": 5783215543118420333,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 46,
+      "geometry": "spirals",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 15210085865689617203,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 47,
+      "geometry": "spirals",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 46,
+      "blue_count": 154,
+      "dataset_seed": 6540254546265347218,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 48,
+      "geometry": "spirals",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 9087597570897320417,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 49,
+      "geometry": "spirals",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 58,
+      "blue_count": 142,
+      "dataset_seed": 404470211881774392,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 50,
+      "geometry": "sine",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 9505642534781133150,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 51,
+      "geometry": "sine",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 151,
+      "blue_count": 49,
+      "dataset_seed": 12161787532759568683,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 52,
+      "geometry": "sine",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 6145743124390817907,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 53,
+      "geometry": "sine",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 154,
+      "blue_count": 46,
+      "dataset_seed": 5488361842980455113,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 54,
+      "geometry": "sine",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 16512509206585801809,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 55,
+      "geometry": "sine",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 65,
+      "blue_count": 135,
+      "dataset_seed": 9936283867764069025,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 56,
+      "geometry": "sine",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 1311490928644321475,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 57,
+      "geometry": "sine",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 51,
+      "blue_count": 149,
+      "dataset_seed": 14457797053274314407,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 58,
+      "geometry": "sine",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 17135738857769557206,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 59,
+      "geometry": "sine",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 158,
+      "blue_count": 42,
+      "dataset_seed": 5546917630619511302,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 60,
+      "geometry": "parabola",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 6747325396445964739,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 61,
+      "geometry": "parabola",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 149,
+      "blue_count": 51,
+      "dataset_seed": 844581189977829747,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 62,
+      "geometry": "parabola",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 9864564537085413229,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 63,
+      "geometry": "parabola",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 137,
+      "blue_count": 63,
+      "dataset_seed": 8417726875052596043,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 64,
+      "geometry": "parabola",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 13518234354854048383,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 65,
+      "geometry": "parabola",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 133,
+      "blue_count": 67,
+      "dataset_seed": 3870125725032805577,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 66,
+      "geometry": "parabola",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 13168592719510775418,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 67,
+      "geometry": "parabola",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 71,
+      "blue_count": 129,
+      "dataset_seed": 10702089782337374130,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 68,
+      "geometry": "parabola",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 5778758158989513136,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 69,
+      "geometry": "parabola",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 160,
+      "blue_count": 40,
+      "dataset_seed": 16735284700128800468,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 70,
+      "geometry": "pinwheel",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 1438913634363632972,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 71,
+      "geometry": "pinwheel",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 51,
+      "blue_count": 149,
+      "dataset_seed": 2155435202963152351,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 72,
+      "geometry": "pinwheel",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 9994376379633702245,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 73,
+      "geometry": "pinwheel",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 60,
+      "blue_count": 140,
+      "dataset_seed": 18298165662652495898,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 74,
+      "geometry": "pinwheel",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 14730262422767988218,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 75,
+      "geometry": "pinwheel",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 132,
+      "blue_count": 68,
+      "dataset_seed": 1563197374291172667,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 76,
+      "geometry": "pinwheel",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 16755865112234744973,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 77,
+      "geometry": "pinwheel",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 66,
+      "blue_count": 134,
+      "dataset_seed": 4883827221408348332,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 78,
+      "geometry": "pinwheel",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 15559135525961475942,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 79,
+      "geometry": "pinwheel",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 140,
+      "blue_count": 60,
+      "dataset_seed": 1212410607640281730,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 80,
+      "geometry": "box_in_box",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 5281458604371544670,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 81,
+      "geometry": "box_in_box",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 131,
+      "blue_count": 69,
+      "dataset_seed": 6729856485475863734,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 82,
+      "geometry": "box_in_box",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 17858984433791047834,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 83,
+      "geometry": "box_in_box",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 158,
+      "blue_count": 42,
+      "dataset_seed": 194725281251854458,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 84,
+      "geometry": "box_in_box",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 15607782548521952813,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 85,
+      "geometry": "box_in_box",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 43,
+      "blue_count": 157,
+      "dataset_seed": 10672182055651844315,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 86,
+      "geometry": "box_in_box",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 7479307526307386761,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 87,
+      "geometry": "box_in_box",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 130,
+      "blue_count": 70,
+      "dataset_seed": 10787932873976998191,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 88,
+      "geometry": "box_in_box",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 2801914619107685802,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 89,
+      "geometry": "box_in_box",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 51,
+      "blue_count": 149,
+      "dataset_seed": 1825043728535589813,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 90,
+      "geometry": "xor_grid",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 12099967084866357228,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 91,
+      "geometry": "xor_grid",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 50,
+      "blue_count": 150,
+      "dataset_seed": 12515575961763245710,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 92,
+      "geometry": "xor_grid",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 4248499860055940548,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 93,
+      "geometry": "xor_grid",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 64,
+      "blue_count": 136,
+      "dataset_seed": 4881707554188219515,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 94,
+      "geometry": "xor_grid",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 10163364776063906614,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 95,
+      "geometry": "xor_grid",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 51,
+      "blue_count": 149,
+      "dataset_seed": 12774074254671493654,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 96,
+      "geometry": "xor_grid",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 11598914573226143387,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 97,
+      "geometry": "xor_grid",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 47,
+      "blue_count": 153,
+      "dataset_seed": 11551765114301095038,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 98,
+      "geometry": "xor_grid",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 3602312636515197031,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 99,
+      "geometry": "xor_grid",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 157,
+      "blue_count": 43,
+      "dataset_seed": 9213085389001081507,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 100,
+      "geometry": "bullseye",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 11074430536248648006,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 101,
+      "geometry": "bullseye",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 158,
+      "blue_count": 42,
+      "dataset_seed": 16868991405373938247,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 102,
+      "geometry": "bullseye",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 18001164073640269689,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 103,
+      "geometry": "bullseye",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 65,
+      "blue_count": 135,
+      "dataset_seed": 14314777239288917913,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 104,
+      "geometry": "bullseye",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 4407482570143185843,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 105,
+      "geometry": "bullseye",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 69,
+      "blue_count": 131,
+      "dataset_seed": 3249971706548812776,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 106,
+      "geometry": "bullseye",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 17182290948821972267,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 107,
+      "geometry": "bullseye",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 135,
+      "blue_count": 65,
+      "dataset_seed": 15803125756009045405,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 108,
+      "geometry": "bullseye",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 16207451744880126021,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 109,
+      "geometry": "bullseye",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 51,
+      "blue_count": 149,
+      "dataset_seed": 3423557454582856025,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 110,
+      "geometry": "diamond_in_diamond",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 8335582206309262417,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 111,
+      "geometry": "diamond_in_diamond",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 48,
+      "blue_count": 152,
+      "dataset_seed": 3792974361594933758,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 112,
+      "geometry": "diamond_in_diamond",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 15412321719491907744,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 113,
+      "geometry": "diamond_in_diamond",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 140,
+      "blue_count": 60,
+      "dataset_seed": 4644700683662298427,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 114,
+      "geometry": "diamond_in_diamond",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 4383202009262127867,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 115,
+      "geometry": "diamond_in_diamond",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 63,
+      "blue_count": 137,
+      "dataset_seed": 13385762832435452711,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 116,
+      "geometry": "diamond_in_diamond",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 14648476186052739165,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 117,
+      "geometry": "diamond_in_diamond",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 156,
+      "blue_count": 44,
+      "dataset_seed": 6708404607073121040,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 118,
+      "geometry": "diamond_in_diamond",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 10410763889648424709,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 119,
+      "geometry": "diamond_in_diamond",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 63,
+      "blue_count": 137,
+      "dataset_seed": 4728847031433457579,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 120,
+      "geometry": "multi_arm_spirals",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 11973404954630510104,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 121,
+      "geometry": "multi_arm_spirals",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 49,
+      "blue_count": 151,
+      "dataset_seed": 5918207009956355318,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 122,
+      "geometry": "multi_arm_spirals",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 11883256858785119332,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 123,
+      "geometry": "multi_arm_spirals",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 65,
+      "blue_count": 135,
+      "dataset_seed": 17631773130173434444,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 124,
+      "geometry": "multi_arm_spirals",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 6158106511746295487,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 125,
+      "geometry": "multi_arm_spirals",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 72,
+      "blue_count": 128,
+      "dataset_seed": 9910113166797267792,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 126,
+      "geometry": "multi_arm_spirals",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 2044177204332040542,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 127,
+      "geometry": "multi_arm_spirals",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 141,
+      "blue_count": 59,
+      "dataset_seed": 10548292904962672021,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 128,
+      "geometry": "multi_arm_spirals",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 8576910229422034201,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 129,
+      "geometry": "multi_arm_spirals",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 130,
+      "blue_count": 70,
+      "dataset_seed": 11211236365804923557,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 130,
+      "geometry": "s_curve",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 10460444426786304006,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 131,
+      "geometry": "s_curve",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 43,
+      "blue_count": 157,
+      "dataset_seed": 135153808337974233,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 132,
+      "geometry": "s_curve",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 8599999112903971518,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 133,
+      "geometry": "s_curve",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 41,
+      "blue_count": 159,
+      "dataset_seed": 1178198395293296943,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 134,
+      "geometry": "s_curve",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 16637049705786141778,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 135,
+      "geometry": "s_curve",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 56,
+      "blue_count": 144,
+      "dataset_seed": 4699407336726347374,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 136,
+      "geometry": "s_curve",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 16282736240972075427,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 137,
+      "geometry": "s_curve",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 58,
+      "blue_count": 142,
+      "dataset_seed": 7519799727731610501,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 138,
+      "geometry": "s_curve",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 9074034116981929870,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 139,
+      "geometry": "s_curve",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 67,
+      "blue_count": 133,
+      "dataset_seed": 12485882683217993298,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 140,
+      "geometry": "sinusoidal_bands",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 620025564085771404,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 141,
+      "geometry": "sinusoidal_bands",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 71,
+      "blue_count": 129,
+      "dataset_seed": 3622753879264856228,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 142,
+      "geometry": "sinusoidal_bands",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 6472028062001617496,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 143,
+      "geometry": "sinusoidal_bands",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 44,
+      "blue_count": 156,
+      "dataset_seed": 2465156875528187825,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 144,
+      "geometry": "sinusoidal_bands",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 15238344108133790293,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 145,
+      "geometry": "sinusoidal_bands",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 69,
+      "blue_count": 131,
+      "dataset_seed": 17306295598759231880,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 146,
+      "geometry": "sinusoidal_bands",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 2576183882849463231,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 147,
+      "geometry": "sinusoidal_bands",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 145,
+      "blue_count": 55,
+      "dataset_seed": 5294307354874772222,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 148,
+      "geometry": "sinusoidal_bands",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 18374198522328594809,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 149,
+      "geometry": "sinusoidal_bands",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 62,
+      "blue_count": 138,
+      "dataset_seed": 4805776002161456433,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 150,
+      "geometry": "radial_sectors",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 14676413043299415083,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 151,
+      "geometry": "radial_sectors",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 44,
+      "blue_count": 156,
+      "dataset_seed": 15086637582314145121,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 152,
+      "geometry": "radial_sectors",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 5385794472915754980,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 153,
+      "geometry": "radial_sectors",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 52,
+      "blue_count": 148,
+      "dataset_seed": 4040267015281160748,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 154,
+      "geometry": "radial_sectors",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 1119151104810914872,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 155,
+      "geometry": "radial_sectors",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 62,
+      "blue_count": 138,
+      "dataset_seed": 14444386550924928755,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 156,
+      "geometry": "radial_sectors",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 17895844652627997662,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 157,
+      "geometry": "radial_sectors",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 157,
+      "blue_count": 43,
+      "dataset_seed": 13815772455121095111,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 158,
+      "geometry": "radial_sectors",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 9749178451972491440,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 159,
+      "geometry": "radial_sectors",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 47,
+      "blue_count": 153,
+      "dataset_seed": 396268471921213458,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 160,
+      "geometry": "ring_of_blobs",
+      "replicate": 0,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 9504709292459422539,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 161,
+      "geometry": "ring_of_blobs",
+      "replicate": 1,
+      "balance": "imbalanced",
+      "red_count": 129,
+      "blue_count": 71,
+      "dataset_seed": 15304874598193010403,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 162,
+      "geometry": "ring_of_blobs",
+      "replicate": 2,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 4609097043245954877,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 163,
+      "geometry": "ring_of_blobs",
+      "replicate": 3,
+      "balance": "imbalanced",
+      "red_count": 156,
+      "blue_count": 44,
+      "dataset_seed": 17440733304868328215,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 164,
+      "geometry": "ring_of_blobs",
+      "replicate": 4,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 1755211721887811310,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 165,
+      "geometry": "ring_of_blobs",
+      "replicate": 5,
+      "balance": "imbalanced",
+      "red_count": 135,
+      "blue_count": 65,
+      "dataset_seed": 11058120142500639277,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 166,
+      "geometry": "ring_of_blobs",
+      "replicate": 6,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 3869730973616052613,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 167,
+      "geometry": "ring_of_blobs",
+      "replicate": 7,
+      "balance": "imbalanced",
+      "red_count": 157,
+      "blue_count": 43,
+      "dataset_seed": 15760182879465832092,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 168,
+      "geometry": "ring_of_blobs",
+      "replicate": 8,
+      "balance": "balanced",
+      "red_count": 100,
+      "blue_count": 100,
+      "dataset_seed": 5607534322198774101,
+      "normalization": "isotropic_fit_bbox_centered"
+    },
+    {
+      "dataset_index": 169,
+      "geometry": "ring_of_blobs",
+      "replicate": 9,
+      "balance": "imbalanced",
+      "red_count": 56,
+      "blue_count": 144,
+      "dataset_seed": 9876535471258721869,
+      "normalization": "isotropic_fit_bbox_centered"
+    }
+  ]
+}
